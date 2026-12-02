@@ -1,3 +1,21 @@
+# 1.6.1
+
+- Added a render Binary option in the right-click menu
+- Added tags in the history modal to indicate what kind of request was executed, if it was not the default
+- Make sure table sub requests (like opening a FHIR reference) are also added to debug logging
+  
+<br>
+
+- Display response headers after POST in a table instead of inside JSON editor
+- Updated button text for creating resources
+- Security updates
+  
+<br>
+
+- Fixed issues where expired certificates in truststore could cause incorrect verification errors
+- Fixed bug where searching while a modal without dedicated background was opened, would search in the background
+- Fixed an issue where Fetch Key ID button no longer worked due to hardened security rules
+
 # 1.6.0
 
 - Added dark mode option
