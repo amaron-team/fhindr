@@ -13,7 +13,7 @@
 <br>
 
 - Fixed issues where expired certificates in truststore could cause incorrect verification errors
-- Fixed bug where searching while a modal without dedicated background was opened, would search in the background
+- Fixed bug where searching while a modal without dedicated searchbar was opened, would search in the background
 - Fixed an issue where Fetch Key ID button no longer worked due to hardened security rules
 
 # 1.6.0
