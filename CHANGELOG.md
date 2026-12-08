@@ -1,3 +1,8 @@
+# 1.6.2
+
+- Small UI improvements
+- Fixed bug where SSIN would not be replaced properly when using pseudo v1
+
 # 1.6.1
 
 - Added a render Binary option in the right-click menu
