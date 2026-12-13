@@ -1,3 +1,18 @@
+# 1.6.3
+
+- Added a toggle to disable Christmas theme
+
+<br>
+
+- Automatically mute Christmas theme music after playing once
+- Updated mute and snow effect buttons with new icons
+- Prevent recalculation of SMART scopes for paging requests
+- Security updates and small UI tweaks
+
+<br>
+
+- Fixed bug where some additional metadata would be included in Excel export
+
 # 1.6.2
 
 - Small UI improvements
